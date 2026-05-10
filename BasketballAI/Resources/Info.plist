@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Camera permission — required for shot detection -->
+    <key>NSCameraUsageDescription</key>
+    <string>BasketballAI 需要使用摄像头来实时检测您的投篮动作，分析出手角度、速度和热区分布。</string>
+
+    <!-- Photo library — for saving highlight clips (future feature) -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>BasketballAI 需要访问相册以保存您的投篮 Highlight 视频。</string>
+
+    <!-- App display name -->
+    <key>CFBundleDisplayName</key>
+    <string>BasketballAI</string>
+
+    <!-- Supported orientations — portrait only for shooting camera -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+
+    <!-- Status bar hidden during camera session -->
+    <key>UIStatusBarHidden</key>
+    <false/>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <true/>
+
+    <!-- Required device capabilities -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>camera</string>
+        <string>arm64</string>
+    </array>
+
+    <!-- Minimum iOS version -->
+    <key>MinimumOSVersion</key>
+    <string>16.0</string>
+</dict>
+</plist>
